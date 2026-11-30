@@ -1,4 +1,4 @@
-const themeBoot = `(function(){try{var s=localStorage.getItem("jla-theme");var d=s==="dark"||(s!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.classList.toggle("dark",d);document.documentElement.style.colorScheme=d?"dark":"light";}catch(e){}})();`;
+import { themeBoot } from "@/components/theme-boot";
 
 export default function RootNotFound() {
   return (

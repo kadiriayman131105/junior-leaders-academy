@@ -6,18 +6,34 @@ import { MoonIcon, SunIcon } from "@/components/Icons";
 
 const storageKey = "jla-theme";
 
+function readStored() {
+  try {
+    return localStorage.getItem(storageKey);
+  } catch {
+    return null;
+  }
+}
+
+function writeStored(value: string) {
+  try {
+    localStorage.setItem(storageKey, value);
+  } catch {
+    // The theme still applies for this visit when storage is blocked.
+  }
+}
+
 export function ThemeToggle() {
   const t = useTranslations("nav");
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    const root = document.documentElement;
-    const sync = () => setDark(root.classList.contains("dark"));
-    sync();
+    const stored = readStored();
+    const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    apply(stored === "dark" || (stored !== "light" && systemDark));
 
     const media = window.matchMedia("(prefers-color-scheme: dark)");
     const onSystem = () => {
-      if (localStorage.getItem(storageKey)) return;
+      if (readStored()) return;
       apply(media.matches);
     };
     media.addEventListener("change", onSystem);
@@ -38,7 +54,7 @@ export function ThemeToggle() {
 
   function toggle() {
     const next = !document.documentElement.classList.contains("dark");
-    localStorage.setItem(storageKey, next ? "dark" : "light");
+    writeStored(next ? "dark" : "light");
     apply(next);
   }
 
