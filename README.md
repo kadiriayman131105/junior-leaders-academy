@@ -4,20 +4,21 @@ Site de l'école privée **Junior Leaders Academy**, à la Deroua (province de N
 
 Le but du site est simple : un parent écrit, appelle, ou envoie un WhatsApp. Le slogan de l'école est *Where Leaders Begin Their Journey* — en arabe, **حيث يبدأ القادة مسيرتهم**.
 
-Site en ligne : [https://jla-gamma.vercel.app/fr](https://jla-gamma.vercel.app/fr)
+Site en ligne : [https://junior-leaders-academy.vercel.app/fr](https://junior-leaders-academy.vercel.app/fr)
 
 | Langue | Adresse |
 | --- | --- |
-| Français | [/fr](https://jla-gamma.vercel.app/fr) |
-| English | [/en](https://jla-gamma.vercel.app/en) |
-| العربية | [/ar](https://jla-gamma.vercel.app/ar) |
+| Français | [/fr](https://junior-leaders-academy.vercel.app/fr) |
+| English | [/en](https://junior-leaders-academy.vercel.app/en) |
+| العربية | [/ar](https://junior-leaders-academy.vercel.app/ar) |
 
 ## Ce que le site contient
 
 - Page d'accueil : présentation, cycles, photos des activités, étapes d'inscription, questions fréquentes, formulaire et carte.
-- Page [Recrutement](https://jla-gamma.vercel.app/fr/recrutement) pour les enseignants (3 ans d'expérience minimum).
-- Mentions légales.
+- Page [Recrutement](https://junior-leaders-academy.vercel.app/fr/recrutement) pour les enseignants (3 ans d'expérience minimum).
+- Page [Mentions légales](https://junior-leaders-academy.vercel.app/fr/mentions-legales).
 - Bouton d'appel et WhatsApp, y compris sur téléphone.
+- Mode clair à la première visite. Le bouton lune dans l'en-tête passe en mode sombre et garde ce choix.
 - Textes en français, anglais et arabe. L'arabe s'affiche de droite à gauche.
 
 Les frais, le transport et les fournitures ne sont pas publiés. Le site invite à les demander à l'administration.
@@ -54,7 +55,7 @@ L'e-mail part vers la boîte de l'école seulement si ces variables sont remplie
 RESEND_API_KEY=
 SCHOOL_EMAIL=
 MAIL_FROM="Junior Leaders Academy <onboarding@resend.dev>"
-NEXT_PUBLIC_SITE_URL=https://jla-gamma.vercel.app
+NEXT_PUBLIC_SITE_URL=https://junior-leaders-academy.vercel.app
 ```
 
 `RESEND_API_KEY` vient de [Resend](https://resend.com). `SCHOOL_EMAIL` est la boîte qui reçoit les inscriptions et les candidatures. Tant que le domaine n'est pas vérifié chez Resend, l'expéditeur reste `onboarding@resend.dev`.
@@ -85,5 +86,5 @@ Vercel publie le site à chaque envoi sur `master`. Après un changement, commit
 Dans Vercel, renseigner les mêmes variables que dans `.env.local`, avec :
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://jla-gamma.vercel.app
+NEXT_PUBLIC_SITE_URL=https://junior-leaders-academy.vercel.app
 ```

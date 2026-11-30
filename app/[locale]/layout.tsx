@@ -18,10 +18,7 @@ const outfit = Outfit({ subsets: ["latin"], display: "swap" });
 const cairo = Cairo({ subsets: ["arabic", "latin"], display: "swap" });
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FFF8F4" },
-    { media: "(prefers-color-scheme: dark)", color: "#0C0F14" },
-  ],
+  themeColor: "#FFF8F4",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",

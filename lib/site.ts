@@ -55,6 +55,11 @@ export function mapsLink() {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`;
 }
 
+const liveSiteUrl = "https://junior-leaders-academy.vercel.app";
+
 export function siteUrl() {
-  return process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim().replace(/\/$/, "");
+  const stale = !configured || /localhost|127\.0\.0\.1|jla-gamma\.vercel\.app/i.test(configured);
+  if (!stale && configured) return configured;
+  return process.env.NODE_ENV === "production" ? liveSiteUrl : "http://localhost:3000";
 }

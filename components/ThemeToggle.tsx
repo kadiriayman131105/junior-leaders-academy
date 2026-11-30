@@ -27,17 +27,7 @@ export function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
-    const stored = readStored();
-    const systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    apply(stored === "dark" || (stored !== "light" && systemDark));
-
-    const media = window.matchMedia("(prefers-color-scheme: dark)");
-    const onSystem = () => {
-      if (readStored()) return;
-      apply(media.matches);
-    };
-    media.addEventListener("change", onSystem);
-    return () => media.removeEventListener("change", onSystem);
+    apply(readStored() === "dark");
   }, []);
 
   function apply(next: boolean) {
