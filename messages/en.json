@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Junior Leaders Academy | Private school in Deroua",
-    "description": "Private preschool and primary school in Deroua (Nouaceur). Arabic, French and English. Enrollment open for 2026-2027. 06 61 10 75 11.",
+    "description": "Private preschool, primary and high school in Deroua (Nouaceur). Arabic, French and English. Enrollment open for 2026-2027. 06 61 10 75 11.",
     "careersTitle": "Teacher recruitment",
-    "careersDescription": "Junior Leaders Academy is hiring preschool and primary teachers in Deroua. At least 3 years of experience.",
+    "careersDescription": "Junior Leaders Academy is hiring preschool, primary and high school teachers in Deroua. At least 3 years of experience.",
     "legalTitle": "Legal notice"
   },
   "nav": {
@@ -23,7 +23,7 @@
     "kicker": "Private school · Deroua",
     "motto": "",
     "title": "Where leaders begin their journey",
-    "lead": "Preschool and primary, in Arabic, French and English. A place to grow, speak up and try.",
+    "lead": "Preschool, primary and high school, in Arabic, French and English. A place to grow, speak up and try.",
     "enroll": "Enroll my child",
     "whatsapp": "Message on WhatsApp",
     "chip": "Deroua · Nouaceur",
@@ -32,8 +32,8 @@
   "facts": {
     "langs": "3 languages",
     "langsSub": "Arabic, French and English",
-    "cycles": "2 cycles",
-    "cyclesSub": "Preschool and primary",
+    "cycles": "3 cycles",
+    "cyclesSub": "Preschool, primary and high school",
     "place": "Deroua",
     "placeSub": "Nouaceur province"
   },
@@ -61,14 +61,17 @@
   },
   "programs": {
     "eyebrow": "Cycles",
-    "title": "From preschool to primary",
-    "lead": "Two cycles, one idea: a child at ease speaking, making and learning.",
+    "title": "From preschool to high school",
+    "lead": "Three cycles, one idea: a student at ease speaking, making and learning.",
     "preKicker": "Preschool",
     "preTitle": "Early years",
     "preText": "Language, movement, life in a group, and the first responsibilities. Children come to play, talk and grow confident.",
     "priKicker": "Six years",
     "priTitle": "Primary",
     "priText": "Reading, writing, numbers, and understanding. Three languages support a solid base and real independence.",
+    "lycKicker": "Secondary",
+    "lycTitle": "High school",
+    "lycText": "High school is part of the school. Classes and streams are confirmed with the administration at enrollment.",
     "cta": "Ask about this level"
   },
   "approach": {
@@ -138,7 +141,7 @@
       },
       {
         "q": "Which grades do you take?",
-        "a": "Preschool and the whole of primary."
+        "a": "Preschool, all of primary, and high school. The exact grade is confirmed with the administration."
       },
       {
         "q": "Where exactly is the school?",
@@ -175,7 +178,8 @@
       { "value": "ap3", "label": "Primary · year 3" },
       { "value": "ap4", "label": "Primary · year 4" },
       { "value": "ap5", "label": "Primary · year 5" },
-      { "value": "ap6", "label": "Primary · year 6" }
+      { "value": "ap6", "label": "Primary · year 6" },
+      { "value": "lycee", "label": "High school" }
     ],
     "form": {
       "name": "Your name",
@@ -212,7 +216,7 @@
     "motto": "Where Leaders Begin Their Journey",
     "instagram": "Instagram",
     "facebook": "Facebook",
-    "tagline": "Private preschool and primary school in Deroua.",
+    "tagline": "Private preschool, primary and high school in Deroua.",
     "visit": "Visit the school",
     "recruit": "Teachers: we are hiring",
     "legal": "Legal notice",
@@ -226,12 +230,13 @@
   "careers": {
     "eyebrow": "Careers",
     "title": "Teach at Junior Leaders Academy",
-    "lead": "The school is hiring qualified preschool and primary teachers. At least 3 years of experience is requested.",
+    "lead": "The school is hiring qualified preschool, primary and high school teachers. At least 3 years of experience is requested.",
     "back": "Back to the home page",
     "roles": [
       { "value": "preschool", "label": "Preschool" },
       { "value": "primary", "label": "Primary" },
-      { "value": "both", "label": "Both" }
+      { "value": "lycee", "label": "High school" },
+      { "value": "both", "label": "Preschool and primary" }
     ],
     "experiences": [
       { "value": "under3", "label": "Under 3 years" },

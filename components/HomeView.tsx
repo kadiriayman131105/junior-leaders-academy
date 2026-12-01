@@ -122,7 +122,7 @@ export async function HomeView({
           <p className="text-sm font-bold text-ember">{programs("eyebrow")}</p>
           <h2 className="display mt-2 max-w-2xl font-extrabold text-ink">{programs("title")}</h2>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">{programs("lead")}</p>
-          <div className="mt-8 grid gap-4 md:grid-cols-2 sm:mt-10">
+          <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3 sm:mt-10">
             <article className="rounded-[1.35rem] bg-orange-soft p-5 sm:rounded-[1.75rem] sm:p-7">
               <p className="text-sm font-extrabold text-ember">{programs("preKicker")}</p>
               <h3 className="mt-2 text-2xl font-extrabold text-ink sm:text-3xl">{programs("preTitle")}</h3>
@@ -136,6 +136,14 @@ export async function HomeView({
               <h3 className="mt-2 text-2xl font-extrabold sm:text-3xl">{programs("priTitle")}</h3>
               <p className="mt-4 max-w-md leading-relaxed text-white/80">{programs("priText")}</p>
               <a href="#contact" className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-extrabold text-navy sm:w-auto">
+                {programs("cta")}
+              </a>
+            </article>
+            <article className="rounded-[1.35rem] border border-line bg-card p-5 sm:rounded-[1.75rem] sm:p-7 md:col-span-2 xl:col-span-1">
+              <p className="text-sm font-extrabold text-ember">{programs("lycKicker")}</p>
+              <h3 className="mt-2 text-2xl font-extrabold text-ink sm:text-3xl">{programs("lycTitle")}</h3>
+              <p className="mt-4 max-w-md leading-relaxed text-ink/80">{programs("lycText")}</p>
+              <a href="#contact" className="mt-6 inline-flex w-full items-center justify-center rounded-full bg-orange px-5 py-3 text-sm font-extrabold text-navy sm:w-auto">
                 {programs("cta")}
               </a>
             </article>

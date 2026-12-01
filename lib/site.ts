@@ -17,7 +17,7 @@ export const site = {
   year: "2026-2027",
 } as const;
 
-export const levelValues = ["ps3", "ps4", "ps5", "ap1", "ap2", "ap3", "ap4", "ap5", "ap6"] as const;
+export const levelValues = ["ps3", "ps4", "ps5", "ap1", "ap2", "ap3", "ap4", "ap5", "ap6", "lycee"] as const;
 
 export const levelLabelFr: Record<(typeof levelValues)[number], string> = {
   ps3: "Préscolaire · 3 ans",
@@ -29,12 +29,14 @@ export const levelLabelFr: Record<(typeof levelValues)[number], string> = {
   ap4: "4e année primaire",
   ap5: "5e année primaire",
   ap6: "6e année primaire",
+  lycee: "Lycée",
 };
 
-export const roleValues = ["preschool", "primary", "both"] as const;
+export const roleValues = ["preschool", "primary", "lycee", "both"] as const;
 export const roleLabelFr: Record<(typeof roleValues)[number], string> = {
   preschool: "Préscolaire",
   primary: "Primaire",
+  lycee: "Lycée",
   both: "Préscolaire et primaire",
 };
 

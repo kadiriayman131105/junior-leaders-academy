@@ -1,6 +1,6 @@
 # Junior Leaders Academy
 
-Site de l'école privée **Junior Leaders Academy**, à la Deroua (province de Nouaceur). Préscolaire et primaire, en arabe, français et anglais.
+Site de l'école privée **Junior Leaders Academy**, à la Deroua (province de Nouaceur). Préscolaire, primaire et lycée, en arabe, français et anglais.
 
 Le but du site est simple : un parent écrit, appelle, ou envoie un WhatsApp. Le slogan de l'école est *Where Leaders Begin Their Journey* — en arabe, **حيث يبدأ القادة مسيرتهم**.
 
@@ -49,18 +49,20 @@ Deux boutons sur chaque formulaire : **e-mail** et **WhatsApp**.
 
 WhatsApp ouvre une conversation déjà remplie. Il fonctionne sans aucune clé.
 
-L'e-mail part vers la boîte de l'école seulement si ces variables sont remplies. Copier `.env.example` vers `.env.local` :
+L'e-mail part vers une boîte **Gmail** de l'école. Copier `.env.example` vers `.env.local`, puis remplir ces deux lignes quand l'adresse est prête :
 
 ```bash
-RESEND_API_KEY=
 SCHOOL_EMAIL=
-MAIL_FROM="Junior Leaders Academy <onboarding@resend.dev>"
-NEXT_PUBLIC_SITE_URL=https://junior-leaders-academy.vercel.app
+GMAIL_APP_PASSWORD=
 ```
 
-`RESEND_API_KEY` vient de [Resend](https://resend.com). `SCHOOL_EMAIL` est la boîte qui reçoit les inscriptions et les candidatures. Tant que le domaine n'est pas vérifié chez Resend, l'expéditeur reste `onboarding@resend.dev`.
+`SCHOOL_EMAIL` est l'adresse Gmail qui reçoit les inscriptions et les candidatures. La laisser vide en attendant. Exemple, le jour où elle existe : `juniorleadersacademy@gmail.com`.
 
-Sans ces clés, le formulaire ne perd pas la demande : il propose le même message sur WhatsApp.
+`GMAIL_APP_PASSWORD` n'est pas le mot de passe du compte. Sur le compte Google : Sécurité, validation en deux étapes, puis « Mots de passe des applications ». Créer un mot de passe nommé « Site JLA » et le coller ici. Le même couple se met dans Vercel.
+
+Le site envoie depuis cette boîte, et y dépose le message. Si le parent a laissé son e-mail, il reçoit aussi un accusé. Répondre au message ouvre sa boîte.
+
+Sans ces deux valeurs, le formulaire ne perd pas la demande : il propose le même message sur WhatsApp.
 
 ## Photos
 
@@ -83,8 +85,10 @@ Le code est sur GitHub : [kadiriayman131105/junior-leaders-academy](https://gith
 
 Vercel publie le site à chaque envoi sur `master`. Après un changement, commit, push, puis attendre la fin du déploiement. Les nouvelles photos de `public/gallery` apparaissent après ce déploiement.
 
-Dans Vercel, renseigner les mêmes variables que dans `.env.local`, avec :
+Dans Vercel, renseigner les mêmes variables que dans `.env.local` :
 
 ```bash
+SCHOOL_EMAIL=
+GMAIL_APP_PASSWORD=
 NEXT_PUBLIC_SITE_URL=https://junior-leaders-academy.vercel.app
 ```

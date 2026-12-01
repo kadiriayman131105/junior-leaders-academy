@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Junior Leaders Academy | École privée à Deroua",
-    "description": "École privée de préscolaire et primaire à Deroua (Nouaceur). Arabe, français et anglais. Inscriptions 2026-2027 ouvertes. 06 61 10 75 11.",
+    "description": "École privée de préscolaire, primaire et lycée à Deroua (Nouaceur). Arabe, français et anglais. Inscriptions 2026-2027 ouvertes. 06 61 10 75 11.",
     "careersTitle": "Recrutement enseignants",
-    "careersDescription": "Junior Leaders Academy recrute des enseignants du préscolaire et du primaire à Deroua. 3 ans d'expérience minimum.",
+    "careersDescription": "Junior Leaders Academy recrute des enseignants du préscolaire, du primaire et du lycée à Deroua. 3 ans d'expérience minimum.",
     "legalTitle": "Mentions légales"
   },
   "nav": {
@@ -23,7 +23,7 @@
     "kicker": "École privée · Deroua",
     "motto": "Where Leaders Begin Their Journey",
     "title": "Là où les leaders commencent leur parcours",
-    "lead": "Préscolaire et primaire, en arabe, français et anglais. Un lieu pour grandir, prendre la parole et oser essayer.",
+    "lead": "Préscolaire, primaire et lycée, en arabe, français et anglais. Un lieu pour grandir, prendre la parole et oser essayer.",
     "enroll": "Inscrire mon enfant",
     "whatsapp": "Écrire sur WhatsApp",
     "chip": "Deroua · Nouaceur",
@@ -32,8 +32,8 @@
   "facts": {
     "langs": "3 langues",
     "langsSub": "Arabe, français et anglais",
-    "cycles": "2 cycles",
-    "cyclesSub": "Préscolaire et primaire",
+    "cycles": "3 cycles",
+    "cyclesSub": "Préscolaire, primaire et lycée",
     "place": "Deroua",
     "placeSub": "Province de Nouaceur"
   },
@@ -61,14 +61,17 @@
   },
   "programs": {
     "eyebrow": "Cycles",
-    "title": "Du préscolaire au primaire",
-    "lead": "Deux cycles, la même idée : un enfant à l'aise pour parler, créer et apprendre.",
+    "title": "Du préscolaire au lycée",
+    "lead": "Trois cycles, la même idée : un élève à l'aise pour parler, créer et apprendre.",
     "preKicker": "Maternelle",
     "preTitle": "Préscolaire",
     "preText": "Le langage, le mouvement, la vie en groupe et les premières responsabilités. L'enfant vient pour jouer, parler et prendre confiance.",
     "priKicker": "Six années",
     "priTitle": "Primaire",
     "priText": "Lire, écrire, compter, et surtout comprendre. Les trois langues portent un socle solide et une vraie autonomie.",
+    "lycKicker": "Secondaire",
+    "lycTitle": "Lycée",
+    "lycText": "Le lycée fait partie de l'école. Les classes et les filières se confirment avec l'administration, au moment de l'inscription.",
     "cta": "Demander ce niveau"
   },
   "approach": {
@@ -138,7 +141,7 @@
       },
       {
         "q": "Quels niveaux accueillez-vous ?",
-        "a": "Le préscolaire (maternelle) et tout le primaire."
+        "a": "Le préscolaire (maternelle), tout le primaire, et le lycée. Le niveau exact se confirme avec l'administration."
       },
       {
         "q": "Où est l'école exactement ?",
@@ -175,7 +178,8 @@
       { "value": "ap3", "label": "3e année primaire" },
       { "value": "ap4", "label": "4e année primaire" },
       { "value": "ap5", "label": "5e année primaire" },
-      { "value": "ap6", "label": "6e année primaire" }
+      { "value": "ap6", "label": "6e année primaire" },
+      { "value": "lycee", "label": "Lycée" }
     ],
     "form": {
       "name": "Votre nom",
@@ -212,7 +216,7 @@
     "motto": "Where Leaders Begin Their Journey",
     "instagram": "Instagram",
     "facebook": "Facebook",
-    "tagline": "École privée de préscolaire et primaire à Deroua.",
+    "tagline": "École privée de préscolaire, primaire et lycée à Deroua.",
     "visit": "Venir à l'école",
     "recruit": "Enseignants : nous recrutons",
     "legal": "Mentions légales",
@@ -226,12 +230,13 @@
   "careers": {
     "eyebrow": "Recrutement",
     "title": "Enseigner à Junior Leaders Academy",
-    "lead": "L'école recrute des enseignants qualifiés pour le préscolaire et le primaire. Une expérience d'au moins 3 ans est demandée.",
+    "lead": "L'école recrute des enseignants qualifiés pour le préscolaire, le primaire et le lycée. Une expérience d'au moins 3 ans est demandée.",
     "back": "Retour à l'accueil",
     "roles": [
       { "value": "preschool", "label": "Préscolaire" },
       { "value": "primary", "label": "Primaire" },
-      { "value": "both", "label": "Les deux" }
+      { "value": "lycee", "label": "Lycée" },
+      { "value": "both", "label": "Préscolaire et primaire" }
     ],
     "experiences": [
       { "value": "under3", "label": "Moins de 3 ans" },

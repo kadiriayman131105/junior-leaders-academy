@@ -1,7 +1,15 @@
-import { Resend } from "resend";
+import nodemailer from "nodemailer";
+
+function inbox() {
+  return process.env.SCHOOL_EMAIL?.trim() || "";
+}
+
+function appPassword() {
+  return (process.env.GMAIL_APP_PASSWORD || "").replace(/\s/g, "");
+}
 
 export function mailReady() {
-  return Boolean(process.env.RESEND_API_KEY && process.env.SCHOOL_EMAIL);
+  return Boolean(inbox() && appPassword());
 }
 
 export function escapeHtml(value: string) {
@@ -25,8 +33,13 @@ export function emailShell(title: string, body: string) {
   </div>`;
 }
 
-function fromAddress() {
-  return process.env.MAIL_FROM || "Junior Leaders Academy <onboarding@resend.dev>";
+function transport() {
+  return nodemailer.createTransport({
+    host: "smtp.gmail.com",
+    port: 465,
+    secure: true,
+    auth: { user: inbox(), pass: appPassword() },
+  });
 }
 
 export async function sendSchoolMail(input: {
@@ -35,23 +48,24 @@ export async function sendSchoolMail(input: {
   replyTo?: string;
   attachments?: { filename: string; content: Buffer }[];
 }) {
-  const resend = new Resend(process.env.RESEND_API_KEY);
-  const { error } = await resend.emails.send({
-    from: fromAddress(),
-    to: [process.env.SCHOOL_EMAIL as string],
+  const to = inbox();
+  await transport().sendMail({
+    from: `Junior Leaders Academy <${to}>`,
+    to,
+    replyTo: input.replyTo || undefined,
     subject: input.subject,
     html: input.html,
-    replyTo: input.replyTo || undefined,
     attachments: input.attachments,
   });
-  return !error;
+  return true;
 }
 
 export async function sendParentMail(input: { to: string; subject: string; html: string }) {
-  const resend = new Resend(process.env.RESEND_API_KEY);
-  await resend.emails.send({
-    from: fromAddress(),
-    to: [input.to],
+  const from = inbox();
+  await transport().sendMail({
+    from: `Junior Leaders Academy <${from}>`,
+    to: input.to,
+    replyTo: from,
     subject: input.subject,
     html: input.html,
   });
